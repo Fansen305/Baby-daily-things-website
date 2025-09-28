@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BabyFactory - Home</title>
+    <link rel="stylesheet" href="BabyFactory.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+     <div class="main-wrapper">
+        <header>
+           <div class="container">
+             <div class="logo">BabyFactory</div>
+             <div class="tagline">Deer Park Mall High-end baby and toddler products specialty store</div>    
+           </div>
+        </header>
+
+        <div class="container">
+           <nav>
+                <ul>
+                    <li><a href="index.html" >Home</a></li>
+                    <li><a href="Clothes.html">Clothes</a></li>
+                    <li><a href="Toys.html">Toys</a></li>
+                    <li><a href="Accessories.html">Accessories</a></li>
+                    <li><a href="AboutUs.html">About Us</a></li>
+                </ul>
+           </nav>
+        </div>
+        
+        <div class="container">
+            <div class="slider">
+                <div class="slide active" style="background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), #ffcce6;">
+                    <div>Welcome to BabyFactory - the best care for your baby</div>
+                </div>
+                <div class="slide" style="background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), #c2e9fb;">
+                    <div>New store opening - 15% off all items</div>
+                </div>
+                <div class="slide" style="background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), #ffddc1;">
+                    <div>Exclusive for members - fine gifts when spending more than $80</div>
+                </div>
+                <div class="slider-nav">
+                    <div class="slider-dot active"></div>
+                    <div class="slider-dot"></div>
+                    <div class="slider-dot"></div>
+                </div>
+            </div>
+        </div>
+            <div class="filter-bar">
+                <button class="filter-btn active" data-filter="all">All products</button>
+                <button class="filter-btn" data-filter="clothing">Baby clothes</button>
+                <button class="filter-btn" data-filter="toys">Learning toys</button>
+                <button class="filter-btn" data-filter="accessories">Fine accessories</button>
+            </div>
+                <div class="product-card" data-category="clothing">
+                    <div class="product-image">
+                        <div class="product-badge">Bestseller</div>
+                        <img src="Organic cotton jumpsuit.jpg" alt="Organic cotton jumpsuit">
+                    </div>
+                    <div class="product-info">
+                        <h2 class="product-title">Organic cotton jumpsuit</h2>
+                        <p class="product-description">Made from 100% GOTS certified organic cotton, it is soft and breathable, providing gentle care for your baby's delicate skin.</p>
+                        <div class="product-price">$29.99</div>
+                        <div class="product-actions">
+                            <button class="btn">View Details</button>
+                            <button class="btn btn-cart" data-id="1001" data-name="Organic cotton jumpsuit" data-price="29.99" data-image="Organic cotton jumpsuit.jpg">Add to cart</button>
+                        </div>
+                    </div>
+                </div>
+        <div class="product-card" data-category="toys">
+            <div class="product-image"><img src="Montessori Early Education Toy Set.jpg" alt="Montessori Early Education Toy Set"></div>
+            <div class="product-info">
+                <h2 class="product-title">Montessori Early Education Toy Set</h2>
+                <p class="product-description">European imported early education toys, promoting hand-eye coordination and sensory development, with safe and odorless water-based paint.</p>
+                <div class="product-price">$19.99</div>
+                <div class="product-actions"> <button class="btn">View Details</button>
+                        <button class="btn btn-cart" data-id="1002" data-name="Montessori Early Education Toy Set" data-price="19.99" data-image="Montessori Early Education Toy Set.jpg">Add to cart</button></div>
+            </div>
+    </div>
+    <div class="product-card" data-category="accessories">
+            <div class="product-image"><img src="Pure silver longevity bracelet.jpg" alt="Pure silver longevity bracelet"></div>
+            <div class="product-info">
+                <h2 class="product-title">Pure silver longevity bracelet</h2>
+                <p class="product-description">Made of 999 sterling silver, featuring traditional auspicious patterns, it symbolizes that the baby will grow up healthy and safe. It can also be customized with inscriptions.</p>
+                <div class="product-price">$29.99</div>
+                <div class="product-actions"> <button class="btn">View Details</button>
+                <button class="btn btn-cart" data-id="1003" data-name="Pure silver longevity bracelet" data-price="29.99" data-image="Pure silver longevity bracelet.jpg">Add to cart</button></div>
+            </div>
+        </div>
+     </div>  
+        <div class="cart-container">
+            <div class="cart-btn">
+                <i class="fas fa-shopping-cart"></i>
+                <div class="cart-count">0</div>
+            </div>
+            <div class="cart-popup">
+                <h3>Shopping cart</h3>
+                <div class="cart-items">
+                   <!-- The shopping cart item will be dynamically added here -->
+                </div>
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <span>$0.00</span>
+                </div>
+                <div class="checkout-btn">Go to checkout</div>
+            </div>
+        </div>
+    <footer>
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <p><a href="index.html">Home</a></p>
+                    <p><a href="#">Products</a></p>
+                    <p><a href="AboutUs.html">About us</a></p>
+                    <p><a href="#">Contact information</a></p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Service Support</h3>
+                    <p><a href="#">Delivery Policy</a></p>
+                    <p><a href="#">Return and exchange policy</a></p>
+                    <p><a href="#">Q&A</a></p>
+                    <p><a href="#">Privacy Policy</a></p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <p>Phone: 0123-456789</p>
+                    <p>Email: info@babyfactory.com</p>
+                    <p>Address: 208, Zone B, 2nd Floor, Deer Park Mall</p>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2015-2025 BabyFactory. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="BabyFactory.js"></script>
+</body>
+</html>
